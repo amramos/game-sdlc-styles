@@ -40,7 +40,7 @@ Prompt core (each prompt adds one line for the person):
   knee-length shorts, brown sandals, arms out a little as if ready to run.
 
 Cleanup, in order:
-1. `comfyui-art/scripts/pixel_post.py key` (flood-fill key; check images looked at).
+1. `generate-local-art/scripts/pixel_post.py key` (flood-fill key; check images looked at).
 2. `tools/frame.py`: drop stray islands, crop to the silhouette and scale so every figure is a set
    number of sprite pixels tall (elder 46, vendor 44, shopper 43, kid 34) with feet on row 46, at
    24 source pixels per sprite pixel. PixelForge's own fit would scale each figure to the canvas

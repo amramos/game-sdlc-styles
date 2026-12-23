@@ -9,16 +9,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # The checker lives in the SDLC plugin, so the site and the plugin never drift apart. It is
-      # pinned to a release: a stricter checker on the SDLC's main can't turn the site red until the
+      # The checker lives in the plugin, so the site and the plugin never drift apart. It is
+      # pinned to a release: a stricter checker on the plugin's main can't turn the site red until the
       # site is updated for it. Bump the tag when a release changes check_entries.py.
       - uses: actions/checkout@v4
         with:
-          repository: amramos/game-ai-sdlc
-          ref: v0.13.0
-          path: .sdlc
+          repository: amramos/game-skills
+          ref: v0.18.0
+          path: .game-skills
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Check every entry, frame, demo page and Godot match
-        run: python .sdlc/plugins/game-sdlc/skills/style-catalog/scripts/check_entries.py .
+        run: python .game-skills/plugins/amramos-game-skills/skills/browse-styles/scripts/check_entries.py .
