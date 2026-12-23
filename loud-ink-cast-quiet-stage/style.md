@@ -113,7 +113,7 @@ The look must never become one game's look. A game in this style changes, from t
 - the interface material, or at least its documents (what the panels are in the fiction);
 - the setting, the cast's designs and the stage's materials.
 
-art-direction's critic checks these four before approving the style guide.
+Settle these four before locking the style guide.
 
 ## Evidence
 

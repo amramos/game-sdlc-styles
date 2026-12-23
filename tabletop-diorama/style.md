@@ -124,7 +124,7 @@ A game in this style changes, from the example:
 - the figurine's proportions and its silhouette pieces;
 - the interface objects that carry the game's information, and the fonts.
 
-art-direction's critic checks these four before approving the style guide.
+Settle these four before locking the style guide.
 
 ## Evidence
 

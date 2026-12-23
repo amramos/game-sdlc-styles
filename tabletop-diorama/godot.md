@@ -69,7 +69,7 @@ What still differs from the web frame, and why:
 
 ## Compatibility traps
 
-From `godot-compatibility.md` (copied beside this file), as they show here:
+From `godot-compatibility.md`, as they show here:
 
 - **2:** albedo is computed in linear and handed to Compatibility as `to_srgb(albedo)`.
 - **15:** colour maps' mipmaps came out about 2/255 darker; `lin_tex()` converts once at load and

@@ -9,8 +9,9 @@ that runs the look in the browser with its example art in `assets/`, and `godot-
 project that rendered the Godot frame. `godot.md` is the part of that project a game needs; the
 project also holds the code that rebuilds the web demo exactly, to re-render the match after a change.
 
-The SDLC plugin ships only what agents read (the index, each entry's text and a 640 px preview), so
-installing it stays light. After changing an entry here:
+The SDLC plugin ships only what's needed to choose a look and try it (the index, each entry's text, its
+web code and a 640 px preview). Agents download `godot.md` from here, for the look a game picked.
+After changing an entry here:
 
 1. `python <sdlc>/plugins/game-sdlc/skills/style-catalog/scripts/build_gallery.py .` (rebuilds `catalog.html`);
 2. `python <sdlc>/plugins/game-sdlc/skills/style-catalog/scripts/check_entries.py .` (the same check CI runs);

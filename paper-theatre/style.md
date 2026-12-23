@@ -124,7 +124,7 @@ A game in this look changes, from the example:
 - the setting, the cast's silhouettes and how each piece is held;
 - the accent's one job.
 
-art-direction's critic checks these before approving the style guide.
+Settle these before locking the style guide.
 
 ## Evidence
 

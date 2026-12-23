@@ -12,7 +12,7 @@ entry's `godot-port/` on the catalog site.
 
 What still differs: texture detail (Godot's anisotropic filtering keeps the hatching slightly
 crisper than WebGL's, and the web frame's JPEG smears colour), glyph rasterisation on the slip and
-placard, and dark tones that land one or two levels low in Compatibility (trap 6). Forward+ renders
+placard, and dark tones that land one or two levels low in Compatibility (trap 7). Forward+ renders
 the same code to within 2/255 of Compatibility. The floor's front face would sit in the house wall's
 plane and z-fight with it at the far left and right below the stage; the demo stops it 0.005
 behind the wall and the port 0.001 behind.
@@ -61,7 +61,7 @@ behind the wall and the port 0.001 behind.
 
 ## Compatibility traps
 
-From `godot-compatibility.md` (copied beside this file): **1** (decode and encode under the Compatibility branch), **4** (`linearize.gdshader`
+From `godot-compatibility.md`: **1** (decode and encode under the Compatibility branch), **4** (`linearize.gdshader`
 decodes only under Compatibility), **15** (prints are mipmapped as half-float linear images,
 `linearize()`), **22** (`_solid()` unions a torn outline with an inner rectangle), and **3, 5, 6,
 8, 14** as every 3D entry. Particular to this look:

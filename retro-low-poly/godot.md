@@ -569,7 +569,7 @@ func make(tex_name: String, source: Image = null) -> ImageTexture:
 
 ## Compatibility traps
 
-- **Unshaded output** (`godot-compatibility.md` (copied beside this file), trap 1): the shader writes gamma-space colour as it is in
+- **Unshaded output** (`godot-compatibility.md`, trap 1): the shader writes gamma-space colour as it is in
   Compatibility and linearises only for the other renderers (`TO_OUTPUT`). Linearising in both made
   the Compatibility frame far too dark (mean difference 56/255).
 - **Dither rows:** canvas `UV` runs top-down; count Bayer rows from the bottom to match GL.

@@ -1,7 +1,8 @@
 # Style catalog index
 
 One block per entry, matched by [../references/matching.md](../references/matching.md). Read this
-file to choose; open an entry's `style.md` only once it's on the shortlist.
+file to choose; open an entry's `style.md` only once
+it's picked to be played.
 
 **`mood`** lists the moods the look can carry with a fitting palette and lighting, not the mood of
 its example frames: colour and lighting belong to each game (an entry's colour rules keep only
@@ -110,7 +111,7 @@ the framing a game was built and played in. `cost`: low, medium, high. `engines`
   suits: [narrative and choice-driven games, story-led roguelites, puzzle-adventures, fables and folk tales, chamber dramas, small-cast management on one set]
   avoid-for: [fast action and hit-reading, free camera, large maps or many units, dense information screens]
   cost: medium
-  requires: [none (every print is drawn in code); optional image model plus keying for detailed back cloths and hero figures]
+  requires: [none (simple prints are drawn in code); optional image model plus keying for detailed prints]
   engines: [web, godot]
   version: 1
 
@@ -126,7 +127,7 @@ the framing a game was built and played in. `cost`: low, medium, high. `engines`
   version: 1
 ```
 
-Vocabulary: `medium` uses gdd-handsoff's list (pixel art, vector, painted 2D, low-poly 3D,
-realistic 3D, text) plus `bold 2D illustration`, `cel-shaded 3D` and `paper cut-out`. `framings` uses its cameras
-plus fixed-stage, fixed-panels, card-table, tabletop, tactics-grid and on-rails. Every frame is
+Vocabulary: `medium` is one of pixel art, vector, painted 2D, low-poly 3D, realistic 3D, text,
+`bold 2D illustration`, `cel-shaded 3D` and `paper cut-out`. `framings` is one of top-down, side, isometric,
+third-person, first-person, fixed-stage, fixed-panels, card-table, tabletop, tactics-grid and on-rails. Every frame is
 `<entry>/frames/*.png|jpg`, 1280×720, made from the entry's `demo.html?frame=…`.

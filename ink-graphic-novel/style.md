@@ -115,7 +115,7 @@ A game in this look changes, from the example:
 - the lettering and title faces, the caption box shape and the panel grid;
 - the setting, the cast's designs and silhouettes, and the share of black in each picture.
 
-art-direction's critic checks these before approving the style guide.
+Settle these before locking the style guide.
 
 ## Evidence
 

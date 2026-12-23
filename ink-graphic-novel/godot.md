@@ -799,7 +799,7 @@ func _draw() -> void:
 
 ## What Godot needed (measured in 4.7.1)
 
-From `godot-compatibility.md` (copied beside this file):
+From `godot-compatibility.md`:
 
 - **18 (no 2D MSAA):** `Ink.fill()` and `Ink.band()` feather by hand. Stroke segments feather only
   their long sides, or the joints show faint beads; dabs use the same fill rather than

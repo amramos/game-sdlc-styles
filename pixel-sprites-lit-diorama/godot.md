@@ -96,7 +96,7 @@ three.js' `IcosahedronGeometry` for foliage and goods; a game can use a flat-sha
 
 ## Compatibility traps (4.7.1)
 
-From `godot-compatibility.md` (copied beside this file): **3, 8, 9** as every 3D entry, and as they show here:
+From `godot-compatibility.md`: **3, 8, 9** as every 3D entry, and as they show here:
 
 1. **Unshaded spatial shaders run in sRGB** (trap 1): lighting the valley, mixing fog and tinting
    sprites happen in the wrong space, and a 45% dark blob comes out much darker. Fix:

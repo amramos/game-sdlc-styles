@@ -117,7 +117,7 @@ A game in this style changes, from the example:
 - the fonts and the interface's shape;
 - the setting and the cast.
 
-art-direction's critic checks these five before approving the style guide.
+Settle these five before locking the style guide.
 
 ## Evidence
 

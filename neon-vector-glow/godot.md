@@ -405,7 +405,7 @@ tested here.
 
 ## Compatibility traps found here
 
-From `godot-compatibility.md` (copied beside this file), as they showed here:
+From `godot-compatibility.md`, as they showed here:
 
 - **18:** `msaa_2d` at 8× on the project, the root viewport and every SubViewport left the frame
   unchanged byte for byte; a 1.1 px centre line looked 2 px wide. `GlowPass` supersamples at 2×.

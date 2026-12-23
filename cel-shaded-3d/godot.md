@@ -24,7 +24,7 @@ post-processing.
 ## What Compatibility needs
 
 Measured against Forward+ in 4.7.1; each changed the frame visibly. The code below handles these
-traps from `godot-compatibility.md` (copied beside this file):
+traps from `godot-compatibility.md`:
 
 - **8, 9:** the flat ambient and the fog live in the toon shader's `light()`; the Environment's
   ambient is black and its fog off.
