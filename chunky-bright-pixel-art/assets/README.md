@@ -54,7 +54,7 @@ Total about 25 KB.
    frame height, on a plain flat solid pure magenta background, completely empty, no ground, no
    shadow." (beast: "Whole animal visible, … fills most of the frame width"; bust: "Head and
    shoulders filling the frame").
-2. **Key**: `comfyui-art/scripts/pixel_post.py key` (flood fill from the border; 69–74% removed).
+2. **Key**: `generate-local-art/scripts/pixel_post.py key` (flood fill from the border; 69–74% removed).
 3. **PixelForge**, run from this folder: `python -m pixelforge clean <keyed.png> --canvas
    cast|beast|bust -o sprites/<name>.png` (snap to the palette at full size → mode-downscale →
    fit, anchored bottom). The backdrop and signal colours are reserved, so snapping cannot put

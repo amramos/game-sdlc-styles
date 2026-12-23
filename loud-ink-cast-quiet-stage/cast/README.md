@@ -6,7 +6,7 @@ the profile's default sampler settings (cfg 1, so there is no negative prompt), 
 Every word, number, panel and chip in `demo.html` is live HTML, never part of these images.
 
 Key colour: flat magenta `#FF00FF`, absent from the example palette's cast. Backdrops were keyed by a
-flood fill from the image border (the same idea as comfyui-art's `pixel_post.py key`), with the
+flood fill from the image border (the same idea as generate-local-art's `pixel_post.py key`), with the
 generator's cast drop shadow on the backdrop keyed with it; then cropped, downscaled and quantized.
 
 | File | Kind | Source | Seed kept | Post |
